@@ -50,7 +50,8 @@ Glossary.grid.Terms = function (config) {
                 scope: this
             },
             menuDisabled: true,
-            width: 30
+            width: 49,
+            fixed: true
         }],
         tbar: [{
             text: _('glossary.term_create'),
